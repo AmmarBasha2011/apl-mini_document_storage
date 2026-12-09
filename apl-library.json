@@ -1,20 +1,20 @@
 {
-  "name": "mini_document_storage",
-  "package": "mini-document-storage",
-  "version": "1.0.0",
-  "title": "مكتبة mini_document_storage — مكتبة mini_document_storage للغة APL للغة APL",
-  "description": "مكتبة mini_document_storage للغة APL. كلمات عربية للغة APL تلف حزمة mini_document_storage.",
-  "entry": "mini_document_storage_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "mini-document-storage"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "mini_document_storage"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-mini_document_storage"
+ "name": "mini_document_storage",
+ "package": "mini-document-storage",
+ "version": "1.0.0",
+ "title": "مكتبة mini_document_storage للغة APL",
+ "description": "مكتبة mini_document_storage للغة APL. كلمات عربية للغة APL تلف حزمة mini_document_storage.",
+ "entry": "mini_document_storage_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "mini-document-storage"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "mini_document_storage"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-mini_document_storage"
 }
